@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .head{
+            display: inline-block;
+        }
+        img{
+            display: block;
+        }
+.container{
+    width: 500px;
+    display: grid;
+    /* grid-template-columns: 100px 100px; */
+    /* grid-template-columns: 100px 2fr 1fr; */
+    grid-template-columns: repeat(3,100px);
+    gap:20px;
+    column-gap: 20px;
+}
+
+
+
+
+    </style>
+
+
+</head>
+<body>
+    <h1 class="head">Hello</h1>
+    <img src="poocha.jpg" alt="image">
+    <img src="panda.jpg" alt="image">
+
+    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Illum nobis repellat facilis temporibus ducimus! Iste cupiditate quibusdam, exercitationem sapiente deserunt, ab fuga enim at consequatur doloremque in, impedit accusantium! Libero!
+
+    </p>
+<div class="container">
+    <div style="background-color: aqua;">box1</div>
+    <div style="background-color: red;">box2</div>
+    <div style="background-color: aqua;">box3</div>
+<div style="background-color: blueviolet;">box1</div>
+    <div style="background-color: red;">box2</div>
+    <div style="background-color: aqua;">box3</div>
+    </div>
+
+</body>
+</html>

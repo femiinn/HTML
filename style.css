@@ -1,0 +1,25 @@
+*{
+    border: 3px solid black;
+    font-size: medium;
+    font-weight: 300;
+}
+#head {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.paragraph {
+    background-color: rgb(155, 164, 146);
+}
+p{
+  
+margin: 30px;
+border: 2px dotted rgb(24, 180, 122);
+padding: 30px;
+}
+footer{
+        height: 20px;
+        padding: 10px;
+        background-color: black;
+        color: aliceblue;
+        text-align: center;    
+    }
+

@@ -1,0 +1,23 @@
+h1{
+    text-align: right;
+    color: rgb(225, 203, 175);
+    text-decoration: underline;
+    font-size: larger;
+}
+p{
+    text-align: center;
+}
+button{
+    text-align: center;
+    background-color: rgb(196, 214, 214);
+    color: blue;
+
+}
+@media(max-width:480px){
+    .card-container{
+    grid-template-columns: repeat(1fr);
+    }
+
+
+}
+
